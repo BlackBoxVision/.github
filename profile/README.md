@@ -194,13 +194,18 @@ Some clients come to us with an idea. Others have a product that needs fixing be
 
 ## How we can help
 
-| Service | What you get |
-| :-- | :-- |
-| [MVP Builders](https://blackboxvision.com/services/mvp-builders/) | A first version in production in about 6 weeks, usually USD 15,000 to 75,000 |
-| [Product Scale](https://blackboxvision.com/services/product-scale/) | We find what is holding your product back, fix it and keep shipping |
-| [Concept Lab](https://blackboxvision.com/services/concept-lab/) | A pilot to test a new technology before you commit a large budget |
-| [Brand & Website](https://blackboxvision.com/services/brand-and-website/) | A brand and a site that explain your offer clearly |
-| [AI Engineering Pods](https://blackboxvision.com/services/ai-engineering-pods/) | Two full-time engineers and a shared tech lead, from USD 16,000 a month |
+| Service | What you get | Price and timing |
+| :-- | :-- | :-- |
+| [**AI agents for your operation**](https://ai.blackboxvision.com/) | Put AI to work in your operation, starting with what your team already knows. | Diagnostic USD 5K · first area USD 15–25K |
+| [**App and MVP development**](https://blackboxvision.com/services/mvp-builders/) | Launch a first version and see if people want it before you pay for the whole product. | USD 15–75K · v1 live in about 6 weeks |
+| [**Dedicated engineering team**](https://blackboxvision.com/services/ai-engineering-pods/) | Our senior engineers join your team, coordinated by our shared tech lead. | From USD 16K per month · 2 engineers |
+| [**Websites and branding**](https://blackboxvision.com/services/brand-and-website/) | A brand and a website that explain what you sell, so the right clients contact you. | Websites and landing pages from USD 1K |
+| [**Software repair and modernization**](https://blackboxvision.com/services/product-scale/) | Fix or modernize a product people already use, so releases are fast and stable again. | Scoped per quarter · 3–6 months |
+| [**Technology pilots**](https://blackboxvision.com/services/concept-lab/) | Find out if AI or another new technology works for your case before a larger investment. | From USD 30K · go/no-go in weeks |
+| [**Forward deployed engineers**](https://blackboxvision.com/services/forward-deployed-engineers/) | Our senior engineers work with your customer until your product runs in production. | From USD 23K per month · for software companies |
+| [**Nearshore software development**](https://blackboxvision.com/services/nearshore-mvp-development/) | We work from Argentina during your working hours, on one project or for your whole roadmap. | Projects from USD 15K · team from USD 16K per month |
+| [**AI-built app audit**](https://blackboxvision.com/services/vibe-coded-product-audit/) | Built with Lovable, Bolt or Cursor? Know the real risk before real users arrive. | USD 30 fixed · report within 24 hours of payment · no call needed |
+| [**Product discovery sprint**](https://blackboxvision.com/services/product-discovery/) | Not sure about scope yet? Get a scope, a cut list and a firm quote first. | USD 5,000 · 2 weeks · credited against the build |
 
 ## Open source
 
