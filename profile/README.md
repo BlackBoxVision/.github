@@ -104,7 +104,7 @@ Some clients come to us with an idea. Others have a product that needs fixing be
 </table>
 
 <details>
-<summary><strong>See 13 more case studies</strong></summary>
+<summary><strong>See 12 more case studies</strong></summary>
 <br>
 
 <table>
@@ -150,12 +150,6 @@ Some clients come to us with an idea. Others have a product that needs fixing be
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://blackboxvision.com/case-studies/daniela-de-lucia/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cases/daniela-de-lucia.webp"><img src="cases/daniela-de-lucia-motion.webp" alt="Daniela De Lucía case study" width="100%"></picture></a>
-      <br><a href="https://blackboxvision.com/case-studies/daniela-de-lucia/"><strong>Daniela De Lucía</strong></a>
-      <br>An online test with a personal result by email
-      <br><sub>Coaching · 2023 · Live in 3 months</sub>
-    </td>
-    <td width="33%" valign="top">
       <a href="https://blackboxvision.com/case-studies/pickit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cases/pickit.webp"><img src="cases/pickit-motion.webp" alt="Pickit case study" width="100%"></picture></a>
       <br><a href="https://blackboxvision.com/case-studies/pickit/"><strong>Pickit</strong></a>
       <br>Pay each pickup point with every invoice in one place
@@ -167,14 +161,14 @@ Some clients come to us with an idea. Others have a product that needs fixing be
       <br>We helped a digital wallet with difficult technical decisions
       <br><sub>Fintech · 2021 · We tested each option in code</sub>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://blackboxvision.com/case-studies/holadoc/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cases/holadoc.webp"><img src="cases/holadoc-motion.webp" alt="HolaDoc case study" width="100%"></picture></a>
       <br><a href="https://blackboxvision.com/case-studies/holadoc/"><strong>HolaDoc</strong></a>
       <br>See a doctor by phone, from booking to payment
       <br><sub>Healthcare · 2020 · Payments and chat in the app</sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://blackboxvision.com/case-studies/hospital-austral/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cases/hospital-austral.webp"><img src="cases/hospital-austral-motion.webp" alt="Hospital Austral case study" width="100%"></picture></a>
       <br><a href="https://blackboxvision.com/case-studies/hospital-austral/"><strong>Hospital Austral</strong></a>
@@ -187,16 +181,12 @@ Some clients come to us with an idea. Others have a product that needs fixing be
       <br>Help local shops sell while their doors were closed
       <br><sub>E-commerce · 2020 · Nearby shops and prepaid purchases</sub>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://blackboxvision.com/case-studies/koi-ventures/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cases/koi-ventures.webp"><img src="cases/koi-ventures-motion.webp" alt="Koi Ventures case study" width="100%"></picture></a>
       <br><a href="https://blackboxvision.com/case-studies/koi-ventures/"><strong>Koi Ventures</strong></a>
       <br>A simpler app to collect and pay with a QR code
       <br><sub>Fintech · 2023 · Partial payments with QR</sub>
     </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
   </tr>
 </table>
 
